@@ -45,3 +45,10 @@ footer span{margin-right:auto}
 .gallery img{border-radius:0;width:100%;height:auto;display:block;filter:drop-shadow(0 20px 40px #0008)}
 .gallery figcaption{flex-direction:column;align-items:flex-start;gap:0;margin-top:.8rem}
 @media(max-width:760px){.hero,#features{grid-template-columns:1fr;gap:0}figure{margin-top:2rem}nav{gap:1rem}footer,header{gap:.8rem}header{font-size:.84rem}.hero{padding-top:2rem}article{padding:1rem 0}}
+.gallery.duo{align-items:flex-end}
+.gallery.duo figure.wide{flex-basis:clamp(240px,30vw,340px)}
+.gallery.duo figure.narrow{flex-basis:clamp(170px,21vw,235px)}
+.watch{display:flex;align-items:center;gap:clamp(1.5rem,5vw,4rem);flex-wrap:wrap}
+.watch figure{flex:0 0 clamp(150px,20vw,220px);padding:0;background:none;border:none;box-shadow:none}
+.watch figure img{width:100%;height:auto;display:block;filter:drop-shadow(0 20px 40px #0008)}
+.watch>div{flex:1 1 300px}
